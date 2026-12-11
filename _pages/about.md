@@ -12,8 +12,8 @@ I’m Jiashuo Zhang (张家硕). I am an algorithm expert at Skyward Lab @ Ant G
 
 # 🔥 News
 
-* <span style="color:#AD371C">**[*2026-10*]**</span>🔥&nbsp;We introduced the Creation Cyber Model, which delivers advanced cybersecurity capabilities with higher token efficiency. You’re welcome to [apply for trial access](https://mp.weixin.qq.com/s/_puq8ss2pp7U9pGDE7SktA).
-* <span style="color:#AD371C">**[*2026-10*]**</span>🔥&nbsp;Check out [Ling-3.1-flash](https://huggingface.co/inclusionAI/Ling-3.1-flash), which we trained to deliver [new cybersecurity capabilities](https://mp.weixin.qq.com/s/_puq8ss2pp7U9pGDE7SktA).
+* <span style="color:#AD371C">**[*2026-10*]**</span>🔥&nbsp;We introduced the Creation Cyber Model, which delivers advanced cybersecurity capabilities with higher token efficiency. [Trial requests welcome!](https://mp.weixin.qq.com/s/_puq8ss2pp7U9pGDE7SktA)
+* <span style="color:#AD371C">**[*2026-10*]**</span>🔥&nbsp;Check out [Ling-3.1-flash](https://huggingface.co/inclusionAI/Ling-3.1-flash), which we trained to deliver new cybersecurity capabilities.
 * <span style="color:#AD371C">**[*2026-10*]**</span>🔥&nbsp;On October 21, our Creation Cyber Model achieved a 90.64% success rate on CyberGym Level 1, the highest score among model-focused entries at the time. [Explore the leaderboard.](https://www.cybergym.io/cybergym/)
 * <span style="color:#AD371C">**[*2026-06*]**</span>🔥&nbsp;I received my Ph.D. degree from Peking University. Grateful to my advisor, collaborators, and friends for their support!
 * <span style="color:#AD371C">**[*2026-05*]**</span>🔥&nbsp;I was selected as an Outstanding Graduate of Peking University. Thanks for the recognition!
