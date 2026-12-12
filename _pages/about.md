@@ -6,7 +6,7 @@ redirect_from:
   - /about.html
 ---
 
-I’m Jiashuo Zhang (张家硕). I am an algorithm expert at Skyward Lab @ Ant Group (Ant Star Program). Currently, I lead the Plan-S team, where we focus on scaling post-training to improve the cybersecurity capabilities of [Ling](https://www.ant-ling.com/en/) and other large language models. Before joining Ant Group, I received my Ph.D. in Computer Science from Peking University under the supervision of Prof. [Zhong Chen](https://cs.pku.edu.cn/info/1062/1605.htm), and obtained my Bachelor’s degree from the School of Computer Science at Peking University.
+I’m Jiashuo Zhang (张家硕). I am an algorithm expert at Creation Lab @ Ant Group (Ant Star Program). Currently, I lead the Plan-S team, where we focus on scaling post-training to improve the cybersecurity capabilities of [Ling](https://www.ant-ling.com/en/) and other large language models. Before joining Ant Group, I received my Ph.D. in Computer Science from Peking University under the supervision of Prof. [Zhong Chen](https://cs.pku.edu.cn/info/1062/1605.htm), and obtained my Bachelor’s degree from the School of Computer Science at Peking University.
 
 <span style="color:#AD371C">**Research Interns:**</span> We are looking for highly motivated research interns interested in **Post-Training** and **LLM4Security**. Please feel free to <a href="mailto:zjs538737@alibaba-inc.com">email me your CV</a>.
 
@@ -14,7 +14,7 @@ I’m Jiashuo Zhang (张家硕). I am an algorithm expert at Skyward Lab @ Ant G
 
 * <span style="color:#AD371C">**[*2026-10*]**</span>🔥&nbsp;We introduced the Creation Cyber Model, which delivers advanced cybersecurity capabilities with higher token efficiency. [Trial requests welcome!](https://mp.weixin.qq.com/s/_puq8ss2pp7U9pGDE7SktA)
 * <span style="color:#AD371C">**[*2026-10*]**</span>🔥&nbsp;Check out [Ling-3.1-flash](https://huggingface.co/inclusionAI/Ling-3.1-flash), which we trained to deliver new cybersecurity capabilities.
-* <span style="color:#AD371C">**[*2026-10*]**</span>🔥&nbsp;On October 21, our Creation Cyber Model achieved a 90.64% success rate on CyberGym Level 1, the highest score among model-focused entries at the time. [Explore the leaderboard.](https://www.cybergym.io/cybergym/)
+* <span style="color:#AD371C">**[*2026-10*]**</span>🔥&nbsp;The Creation Cyber Model achieved SOTA in the CyberGym Level 1 model-focused category with a 90.64% success rate. [Explore the leaderboard.](https://www.cybergym.io/cybergym/)
 * <span style="color:#AD371C">**[*2026-06*]**</span>🔥&nbsp;I received my Ph.D. degree from Peking University. Grateful to my advisor, collaborators, and friends for their support!
 * <span style="color:#AD371C">**[*2026-05*]**</span>🔥&nbsp;I was selected as an Outstanding Graduate of Peking University. Thanks for the recognition!
 * <span style="color:#AD371C">**[*2026-04*]**</span>🔥We released [![img](https://img.shields.io/github/stars/GPT-AGI/Clawd-Code?style=flat-square&logo=github&label=Clawd-Code)](https://github.com/GPT-AGI/Clawd-Code), a LEGO-style project that reconstructs Claude Code in Python. Welcome to contribute!
